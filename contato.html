@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>NerdFio — Contato</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cor-fundo: #F6F7FB;
+            --cor-escuro: #0B1020;
+            --cor-primaria: #7C5CFF;
+            --cor-accento: #FF7A59;
+            --cor-texto: #333333;
+            --cor-texto-secundario: #9AA3B2;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 20px;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+        }
+        nav {
+            background-color: var(--cor-escuro);
+            padding: 10px;
+        }
+        nav a {
+            color: var(--cor-fundo);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+        }
+        nav a:hover {
+            color: var(--cor-accento);
+        }
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--cor-primaria);
+            text-align: center;
+            margin-top: 20px;
+        }
+        form {
+            max-width: 500px;
+            margin: 30px auto;
+            background-color: #fff;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--cor-texto);
+        }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            font-family: 'Inter', sans-serif;
+            color: var(--cor-texto);
+        }
+        input[type="reset"], input[type="submit"] {
+            padding: 10px 20px;
+            margin-right: 10px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            color: var(--cor-fundo);
+        }
+        input[type="reset"] {
+            background-color: var(--cor-accento);
+        }
+        input[type="submit"] {
+            background-color: var(--cor-primaria);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="loja.html">Loja</a>
+        <a href="contato.html">Contato</a>
+        <a href="equipe.html">Equipe</a>
+    </nav>
+
+    <h2>Fale com a NerdFio</h2>
+    <form action="#" method="get">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="assunto">Assunto:</label>
+        <input type="text" id="assunto" name="assunto" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+        <input type="reset" value="Enviar">
+        <!-- Reset limpa o formulário -->
+    </form>
+
+    <footer style="margin-top: 40px; text-align: center; background-color: var(--cor-escuro); color: var(--cor-fundo); padding: 20px;">
+        &copy; 2025 NerdFio
+    </footer>
+
+</body>
+</html>
